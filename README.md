@@ -8,7 +8,7 @@
 ## 🚀 Technologies & Tools
 
 - **Languages:** Java, C#  
-- **Databases:** MySQL, SQL Server  
+- **Databases:** MySQL, NoSQL, SQL Server  
 - **Frameworks:** Spring Boot, .NET  
 - **Tools:** Git, Docker, Postman  
 
